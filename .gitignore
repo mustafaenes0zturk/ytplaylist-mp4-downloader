@@ -1,0 +1,11 @@
+downloads/
+*.part
+*.tmp
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+.idea/
+.vscode/
